@@ -1,8 +1,8 @@
-import { createFileRoute } from "@tanstack/solid-router";
-import MyCon from "@/MyComponent";
+import { createFileRoute } from '@tanstack/solid-router';
+import MyCon from '@/MyComponent';
 
-export const Route = createFileRoute("/about")({
-  component: About,
+export const Route = createFileRoute('/about')({
+  component: About
 });
 
 function About() {

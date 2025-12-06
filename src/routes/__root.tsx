@@ -1,15 +1,15 @@
-import { createRootRoute, Link, Outlet } from "@tanstack/solid-router";
-import { TanStackRouterDevtools } from "@tanstack/solid-router-devtools";
+import { createRootRoute, Link, Outlet } from '@tanstack/solid-router';
+import { TanStackRouterDevtools } from '@tanstack/solid-router-devtools';
 
 const RootLayout = () => (
   <>
-    <div class="p-2 flex gap-2">
+    <div class="flex gap-2 p-2">
       <Link to="/" class="[&.active]:font-bold">
         Home
-      </Link>{" "}
+      </Link>{' '}
       <Link to="/about" class="[&.active]:font-bold">
         About
-      </Link>{" "}
+      </Link>{' '}
       <Link to="/app" class="[&.active]:font-bold">
         App
       </Link>

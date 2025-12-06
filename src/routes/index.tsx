@@ -1,7 +1,7 @@
-import { createFileRoute } from "@tanstack/solid-router";
+import { createFileRoute } from '@tanstack/solid-router';
 
-export const Route = createFileRoute("/")({
-  component: Index,
+export const Route = createFileRoute('/')({
+  component: Index
 });
 
 function Index() {

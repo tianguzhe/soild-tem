@@ -1,9 +1,9 @@
-import { createSignal } from "solid-js";
-import viteLogo from "/vite.svg";
-import { createFileRoute } from "@tanstack/solid-router";
+import { createFileRoute } from '@tanstack/solid-router';
+import { createSignal } from 'solid-js';
+import viteLogo from '/vite.svg';
 
-export const Route = createFileRoute("/app")({
-  component: App,
+export const Route = createFileRoute('/app')({
+  component: App
 });
 
 function App() {
@@ -18,7 +18,7 @@ function App() {
       </div>
       <h1>Vite + Solid</h1>
       <div class="flex min-h-svh flex-col items-center justify-center">
-        <button onClick={() => setCount((count) => count + 1)}>
+        <button onClick={() => setCount(count => count + 1)}>
           count is {count()}
         </button>
         <p>
