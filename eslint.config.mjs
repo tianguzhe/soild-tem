@@ -10,8 +10,13 @@ export default [
     languageOptions: {
       parser: tsParser,
       parserOptions: {
-        project: "tsconfig.json",
+        project: "tsconfig.app.json",
       },
-    },
+      globals: {
+        document: "readonly",
+        window: "readonly",
+        navigator: "readonly",
+      },
+    }
   },
 ];

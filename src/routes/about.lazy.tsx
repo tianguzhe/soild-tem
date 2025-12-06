@@ -1,7 +1,7 @@
-import { createFileRoute } from '@tanstack/solid-router';
 import MyCon from '@/MyComponent';
+import { createLazyFileRoute } from '@tanstack/solid-router';
 
-export const Route = createFileRoute('/about')({
+export const Route = createLazyFileRoute('/about')({
   component: About
 });
 

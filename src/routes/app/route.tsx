@@ -1,4 +1,4 @@
-import { createFileRoute } from '@tanstack/solid-router';
+import { createFileRoute, Outlet } from '@tanstack/solid-router';
 import { createSignal } from 'solid-js';
 import viteLogo from '/vite.svg';
 
@@ -22,12 +22,9 @@ function App() {
           count is {count()}
         </button>
         <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
+          <Outlet />
         </p>
       </div>
-      <p class="read-the-docs">
-        Click on the Vite and Solid logos to learn more
-      </p>
     </>
   );
 }
