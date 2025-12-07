@@ -1,4 +1,4 @@
-import { createLazyFileRoute } from '@tanstack/solid-router';
+import { createLazyFileRoute, useNavigate } from '@tanstack/solid-router';
 
 export const Route = createLazyFileRoute('/app/dashboard')({
   component: RouteComponent
